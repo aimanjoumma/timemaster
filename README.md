@@ -19,4 +19,3 @@ This is a starter Flutter project scaffold for *TimeMaster*, a cross-platform ti
 - Records runs in local SQLite (sqflite).
 - Basic per-activity history list and a simple line/bar chart using fl_chart.
 
-This is a starter codebase and intended to be expanded. If you want, I can expand any module (database, charts, sync) next.
